@@ -1,6 +1,7 @@
 Welcome to the blah-blah wiki!
 1.4 IDENTIFY CONSTRAINTS
 step 1: prepare a list of design constraints
+
 SI.NO|CONSTRAINTS|
 ---------|---------|
 1|the machine should be made within 3 months|
